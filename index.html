@@ -544,10 +544,10 @@
 
             <!-- 1. Bayesian Inverse PINN Posterior Fidelity -->
             <article class="research-item">
-                <span class="item-status status-review">Submitted (Double-Anonymous) &bull; Inverse Problems (IOP Publishing) &amp; ICLR 2027 Workshop</span>
+                <span class="item-status status-working">Preprint &bull; Target: UAI 2027 &amp; ICLR 2027 Workshop</span>
                 <h3>Parameter-Space Error Localization and Posterior Fidelity of PINN Forward Surrogates</h3>
                 <p class="desc">
-                    Proved inverse-noise Total Variation and Wasserstein-1 stability bounds ($\mathcal{O}(\sigma_{\mathrm{noise}}^{-2})$), showing forward errors govern posteriors strictly through discrete sensor projections and exponential likelihood reweighting ($>10^{13}\times$ bulk-tail distortion asymmetry). Validated across a balanced 240-model ensemble, calibrated via Bayesian Fidelity Ratios ($\mathrm{BFR}_{99} \in [1.63, 2.28]$) and non-oracle pilot screening ($r=0.884$ with $10$--$50$ queries, $43.3\times$ lower scatter, $0.585\,\mathrm{ms}$ overhead), and isolated the Observational Projection Crossover in 2D Navier--Stokes ($r=0.848$ vs.\ $0.741$, $p_{\mathrm{Bonf}}=0.00508$) and 5D diffusion ($r=0.829$ vs.\ $0.533$).
+                    Proved inverse-noise Total Variation and Wasserstein-1 stability bounds ($\mathcal{O}(\sigma_{\mathrm{noise}}^{-2})$), showing forward errors govern posteriors strictly through discrete sensor projections and exponential likelihood reweighting ($>10^{13}\times$ bulk-tail distortion asymmetry). Validated across a balanced 240-model ensemble, calibrated via Bayesian Fidelity Ratios ($\mathrm{BFR}_{99} \in [1.63, 2.28]$) and non-oracle pilot screening ($r=0.8840$ with $10$&ndash;$50$ queries, $43.3\times$ lower scatter, $0.585\,\mathrm{ms}$ overhead), and isolated the Observational Projection Crossover in 2D Navier&ndash;Stokes ($r=0.848$ vs. $0.741$, $p_{\mathrm{Bonf}}=0.00508$) and 5D diffusion ($r=0.829$ vs. $0.533$).
                 </p>
                 <div class="math-box">
                     $\mathcal{W}_1(\pi, \widehat{\pi}) \le \mathrm{diam}(\Theta) \cdot d_{\mathrm{TV}}(\pi, \widehat{\pi}) \le \frac{\mathrm{diam}(\Theta)}{2}\left[\exp(2R\varepsilon + \varepsilon^2) - 1\right] = \mathcal{O}(\sigma_{\mathrm{noise}}^{-2})$
