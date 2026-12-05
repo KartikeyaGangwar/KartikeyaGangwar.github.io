@@ -624,42 +624,44 @@
                 </div>
             </article>
 
-            <!-- 5. AS-PINN -->
+            <!-- 5. ATLAS -->
             <article class="research-item">
-                <span class="item-status status-working">Working Paper &bull; Target: SIAM J. Scientific Computing (SISC)</span>
-                <h3>AS-PINN: Autonomous Parameter-Space Adaptive Mesh Refinement</h3>
+                <span class="item-status status-working">Preprint &bull; Target: Computer Methods in Applied Mechanics and Engineering (CMAME)</span>
+                <h3>ATLAS: Adaptive Tiling of Localized Anisotropic Subspaces for Parameter-Space AMR</h3>
                 <p class="desc">
-                    Engineered autonomous domain decomposition via vectorized per-sample Gram alignment profiling ($\mathcal{G}_{ij} = \cos \angle(\mathbf{g}_i, \mathbf{g}_j)$ via <code>torch.func.vmap</code>) with exact zero-disruption cleavage invariance ($\|u^{(N+1)} - u^{(N)}\| = 0$). Attained a <strong>$725.6\times$ loss reduction</strong> over standard PINNs, PCGrad, and CAGrad on high-frequency Helmholtz ($k=4\pi$) and singular 2D Klein-Gordon systems.
+                    Engineered autonomous domain decomposition via vectorized per-sample Gram alignment profiling ($\mathcal{G}_{ij} = \cos \angle(\mathbf{g}_i, \mathbf{g}_j)$ via <code>torch.func.vmap</code>) with exact zero-disruption cleavage invariance ($\|u^{(N+1)} - u^{(N)}\| = 0$). Across 9 PDE systems, achieved a <strong>$418.5\times$ loss reduction</strong> on high-frequency Helmholtz ($k=4\pi$), $3.23\%$ relative $L_2$ ($97.9\times$ lower loss) on 2D Convection, and $7.17\%$ ($9.5\times$ lower $L_2$ error) on $Re=100$ cavity flow.
                 </p>
                 <div class="item-figure-preview" onclick="openModal('assets/images/as_pinn_amr.png')">
                     <img src="assets/images/as_pinn_amr.png" alt="Adaptive Subspace Parameter Mesh Refinement" loading="lazy">
                 </div>
                 <div class="item-links">
-                    <a href="https://github.com/KartikeyaGangwar/as-pinn" target="_blank">GitHub Codebase &rarr;</a>
+                    <a href="https://doi.org/10.5281/zenodo.22822521" target="_blank">Preprint DOI: 10.5281/zenodo.22822521 &rarr;</a>
+                    <a href="https://github.com/KartikeyaGangwar/atlas-neural-amr" target="_blank">GitHub Codebase &rarr;</a>
                 </div>
             </article>
 
-            <!-- 6. AS-ViT MultiTask -->
+            <!-- 6. PRISM -->
             <article class="research-item">
-                <span class="item-status status-working">Working Paper &bull; Target: IEEE TPAMI / CVPR</span>
-                <h3>AS-ViT: Dynamic Latent Expert Routing in Multi-Task Vision</h3>
+                <span class="item-status status-working">Preprint Archive &bull; Multi-Task Dense Vision</span>
+                <h3>PRISM: Partition-of-Unity Routing for Isolated Subspace Manifolds</h3>
                 <p class="desc">
-                    Resolved multi-task negative transfer in dense vision backbones by tracking inter-task Gram matrix negative eigenvalues ($\lambda_{\min}(\mathcal{G}) < -\tau$). Dynamically cleaves dedicated latent expert subspaces using Partition of Unity (PoU) gating, delivering a <strong>$+5.84\%$ mean multi-task gain</strong> across semantic segmentation, monocular depth estimation, and 3D surface normal prediction on the NYUv2 benchmark.
+                    Resolved multi-task negative transfer in dense DINOv2 vision backbones by tracking inter-task Gram clash matrices via <code>torch.func.vmap</code> with $C^2$ Quintic Hermite routing, 2D Haar wavelets, and Sobolev $W^{1,2}$ tangent/curl constraints. On authentic NYUv2 RGB-D ($2^3$ factorial ablation, $19/19$ tests), cut Depth AbsRel by <strong>$-41.6\%$</strong> ($0.2420$ vs.\ $0.4146$) and raised $\delta_1 &lt; 1.25$ accuracy by <strong>$+168\%$</strong> ($52.30\%$ vs.\ $19.53\%$).
                 </p>
                 <div class="item-figure-preview" onclick="openModal('assets/images/as_vit_multitask.png')">
-                    <img src="assets/images/as_vit_multitask.png" alt="Adaptive Subspace Vision Transformer Benchmark on NYUv2" loading="lazy">
+                    <img src="assets/images/as_vit_multitask.png" alt="PRISM Multi-Task Vision Benchmark on NYUv2" loading="lazy">
                 </div>
                 <div class="item-links">
-                    <a href="https://github.com/KartikeyaGangwar/as-vit-multitask" target="_blank">GitHub Codebase &rarr;</a>
+                    <a href="https://doi.org/10.5281/zenodo.22974130" target="_blank">Preprint DOI: 10.5281/zenodo.22974130 &rarr;</a>
+                    <a href="https://github.com/KartikeyaGangwar/prism-multitask-vision" target="_blank">GitHub Codebase &rarr;</a>
                 </div>
             </article>
 
             <!-- 7. Null-Space PINN -->
             <article class="research-item">
-                <span class="item-status status-working">Working Paper &bull; Target: Journal of Computational Physics (JCP)</span>
+                <span class="item-status status-review">Under Review &bull; Neural Networks (Elsevier) [MS #NEUNET-D-26-09502]</span>
                 <h3>Null-Space PINN: Algebraic Gradient Orthogonality on Boundary Domains</h3>
                 <p class="desc">
-                    Decomposed the neural parameter manifold into orthogonal direct-sum subspaces ($\Theta = \Theta_0 \oplus \Theta_1$, $\mathcal{W}_0 \mathcal{W}_1^\top = \mathbf{0}$) blended via a $C^2$ Quintic Hermite seam operator ($\psi(\xi) = 6\xi^5 - 15\xi^4 + 10\xi^3$). Proved structural gradient orthogonality ($\langle \nabla \mathcal{L}_{\mathrm{if}}, \nabla \mathcal{L}_{\mathrm{des}} \rangle \equiv 0$) on saturated boundary domains, eliminating gradient pathology in stiff reaction-diffusion equations.
+                    Decomposed the neural parameter manifold into orthogonal direct-sum subspaces ($\Theta = \Theta_0 \oplus \Theta_1$, $\mathcal{W}_0 \mathcal{W}_1^\top = \mathbf{0}$) blended via a $C^2$ Quintic Hermite seam operator ($\psi(\xi) = 6\xi^5 - 15\xi^4 + 10\xi^3$). Proved structural gradient orthogonality ($|\cos| &lt; 10^{-5}$) on saturated boundary domains, cutting boundary interface violation by $6.4\times$&ndash;$29.1\times$ across 8-seed benchmarks while mapping the 11-point sharing Pareto frontier ($\alpha \in [0, 1]$).
                 </p>
                 <div class="item-figure-preview" onclick="openModal('assets/images/null_space_rps.png')">
                     <img src="assets/images/null_space_rps.png" alt="Null Space PINN Gradient Orthogonality" loading="lazy">
@@ -673,9 +675,9 @@
             <!-- 8. Deep-EEP-PINN -->
             <article class="research-item">
                 <span class="item-status status-engine">Research Engine &bull; Quantitative Finance</span>
-                <h3>Deep-EEP-PINN: Pricing High-Dimensional American Basket Options</h3>
+                <h3>Deep-EEP-PINN: High-Dimensional ($d=50$) &amp; Heston Option Pricing Engine</h3>
                 <p class="desc">
-                    Priced correlated American basket options up to <strong>$d = 50$ underlying assets (1,225 correlations)</strong>, breaking Bellman's Curse of Dimensionality ($N^d$) via Directional Autograd Hessian Trace Contraction in $\mathcal{O}(d)$ linear complexity ($< 3\,\mathrm{GB}$ VRAM). Validated against 100,000-path Longstaff–Schwartz Monte Carlo and Crank–Nicolson PSOR with $0.37\%$ relative pricing discrepancy.
+                    Priced correlated American basket options up to <strong>$d = 50$ underlying assets (1,225 correlations)</strong> via $\mathcal{O}(d)$ directional Hessian trace contractions ($&lt; 3\,\mathrm{GB}$ VRAM), achieving <strong>$3.94\,\mathrm{ms}$ inference latency</strong> ($176{,}760\times$ faster than 100k-path Longstaff&ndash;Schwartz Monte Carlo at $\$0.08$ mean diff, $0.37\%$ 1D rel.\ $L_2$ vs.\ PSOR). Extended to 2D Heston Stochastic Volatility via Fourier inversion, Fischer&ndash;Burmeister KKT loss, 2D ADI / Andersen QE MC validation ($4.002\,\mathrm{ms}$), and equity option calibration (<code>SPY</code>/<code>AAPL</code>/<code>QQQ</code>).
                 </p>
                 <div class="item-figure-preview" onclick="openModal('assets/images/black_scholes_surface.png')">
                     <img src="assets/images/black_scholes_surface.png" alt="American Basket Options Free Boundary Surface" loading="lazy">
@@ -690,7 +692,7 @@
                 <span class="item-status status-engine">Open-Source Framework &bull; Target: JOSS</span>
                 <h3>BRSDK: Real-Time In-Engine Physics Telemetry for Autonomous Vehicles</h3>
                 <p class="desc">
-                    High-frequency telemetry extraction framework operating inside BeamNG's <strong>2,000\,Hz soft-body vehicle physics thread</strong> with zero dynamic Lua heap allocations during logging. Built an Apache Arrow columnar Python SDK with Polars streaming and zero-copy DLPack PyTorch tensor interchange for offline reinforcement learning and state estimation.
+                    High-frequency telemetry extraction framework operating inside BeamNG's <strong>2,000 Hz soft-body vehicle physics thread</strong> with zero dynamic Lua heap allocations during logging. Built an Apache Arrow columnar Python SDK with Polars streaming and zero-copy DLPack PyTorch tensor interchange for offline reinforcement learning and state estimation.
                 </p>
                 <div class="item-figure-preview" onclick="openModal('assets/images/brsdk_architecture.svg')">
                     <img src="assets/images/brsdk_architecture.svg" alt="BRSDK Real-Time Telemetry Architecture" loading="lazy">
